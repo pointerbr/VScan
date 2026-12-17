@@ -1,6 +1,18 @@
 import socket
 import argsparse
 
+class color:
+        Preto = "\033[1;30m"
+        Vermelho = "\033[1;31m"
+        Verde = "\033[1;32m"
+        Amarelo = "\033[1;33m"
+        Azul = "\033[1;34m"
+        Magenta = "\033[1;35m"
+        Cyan = "\033[1;36m"
+        Branco_Cinza_Claro = "\033[1;37m"
+        Negrito = "\033[1m"
+
+
 Portas_inseguras = {
     20: "FTP-DATA - transferência sem criptografia",
     21: "FTP - credenciais podem trafegar sem criptografia",

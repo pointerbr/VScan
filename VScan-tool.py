@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 import socket
 import argsparse
+import os
+import argparse
 
 class color:
         Preto = "\033[1;30m"
